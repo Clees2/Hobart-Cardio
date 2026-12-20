@@ -34,6 +34,10 @@
   .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--muted)}
   .search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--muted);
        border:1px solid var(--line);border-radius:4px;padding:1px 6px;background:var(--card)}
+  .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 0 10px;border-bottom:1px solid var(--line)}
+  .tabs a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;padding:8px 12px;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .tabs a:hover{color:var(--ink)}
+  .tabs a.on{color:var(--accent);border-bottom-color:var(--accent)}
   nav.jump{display:flex;gap:6px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none}
   nav.jump a{white-space:nowrap;font-size:13px;color:var(--muted);text-decoration:none;padding:5px 10px;
        border:1px solid var(--line);border-radius:999px}
@@ -81,6 +85,11 @@
         <kbd>/</kbd>
       </label>
     </div>
+    <nav class="tabs" aria-label="Site">
+      <a href="./" class="on" aria-current="page">Clinical links</a>
+      <a href="discharge/">Discharge guidelines</a>
+      <a href="handbook/">Reg/RMO Handbook</a>
+    </nav>
     <nav class="jump" id="jump" aria-label="Sections"></nav>
   </div>
 </header>
